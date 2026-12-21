@@ -1,0 +1,33 @@
+name: Freigegebene Versionshinweise
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: changelogs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: node --test .github/sync.test.mjs
+      - id: collect
+        run: node .github/sync.mjs
+      - name: Geprüfte Hinweise speichern
+        if: always() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')
+        run: |
+          set -euo pipefail
+          git add -- '*/Changelog.md'
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Freigegebene Versionshinweise ergänzen'
+          git push origin HEAD:main
