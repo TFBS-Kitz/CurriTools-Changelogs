@@ -1,3 +1,12 @@
+## Version 1.1.0
+
+- Unter „Einrichtung“ sehen Sie oben rechts, ob Sie das Sperrpasswort und den Kalender eingerichtet und alle Reiter im Regelmanager angesehen haben. Orange Punkte zeigen offene Aufgaben, grüne Punkte zeigen erledigte Aufgaben.
+- Auf einem bereits aktivierten Gerät kann Grade Ihre Lizenz im selben Windows-Benutzerkonto automatisch online wiederherstellen, wenn der gespeicherte Gerätenachweis noch vorhanden ist.
+- Sie können Klassen für Lehrgänge und Jahresschulen ohne Kalender anlegen. Ein Hinweis im Menüband führt Sie zur Einrichtung, wenn Sie die Termine später ergänzen möchten.
+- Bei einer Neuinstallation stehen Ihnen je drei Beispiele für allgemeine Mitarbeit, Beobachtung und Kompetenzbereiche zur Verfügung. Ihre eigenen Kataloge bleiben bei Updates erhalten.
+- Im Regelmanager erklärt jeder Reiter unter „Notenschwellen“ und „Gewichtung“, wie sich Ihre Einstellungen auf die Note auswirken.
+- In der Titelleiste sehen Sie direkt neben „CurriTools Grade“, welche Version Sie verwenden.
+
 ## Version 1.0.90
 
 - Ein Klick auf „Start“ bringt Sie jederzeit zurück zur Klassenliste und zum Dashboard.
