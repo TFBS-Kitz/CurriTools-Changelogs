@@ -1,3 +1,14 @@
+## Version 1.0.90
+
+- Ein Klick auf „Start“ bringt Sie jederzeit zurück zur Klassenliste und zum Dashboard.
+- Im Gesamtlehrgang (Modell 2) können spätere Mitarbeit und Kompetenzüberprüfungen stärker zählen. Im Regelmanager passen Sie den Verlauf von 80 % bis 120 % an.
+- Im Backupmanager haben die Einstellungen für den Backupordner jetzt die ganze Breite. Der Platzhalter für den Schulexport entfällt.
+- Im Regelmanager erkennen Sie zusammengehörige Einstellungen und Untergruppen jetzt leichter an den Farbverläufen.
+- Im Schülerbericht sehen Sie die Leistungen direkt neben dem Bewertungsverlauf. Die PDF-Vorschau fasst die Angaben möglichst auf einer A4-Seite zusammen und zeigt die Notizen am Schluss.
+- Klicken Sie in Grade auf die Versionsnummer, um zu lesen, was sich seit den letzten Veröffentlichungen geändert hat.
+- Auch ohne Internetverbindung können Sie die zuletzt geladenen Hinweise lesen, selbst wenn Sie Grade inzwischen geschlossen haben.
+- Bei einem Update können Sie zwischen den angebotenen Dateien wählen. Grade zeigt vor dem Herunterladen an, wie groß die ausgewählte Datei ist.
+
 ## Version 1.0.83
 
 - Sie können die Notenübersicht und die Schülerstatistik vor dem Drucken als PDF ansehen.
